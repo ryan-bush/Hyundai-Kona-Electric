@@ -17,12 +17,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 0
     KONAEV_TP_FR: 0
-    KONAEV_TP_RL: 0
-    KONAEV_TP_RR: 33.4
+    KONAEV_TP_RL: 33.4
+    KONAEV_TP_RR: 0
     KONAEV_TT_FL: -50
     KONAEV_TT_FR: -50
-    KONAEV_TT_RL: -50
-    KONAEV_TT_RR: 11
+    KONAEV_TT_RL: 11
+    KONAEV_TT_RR: -50
   response: |-
     7A8101762C00BFFFF00
     7A82100000000020000
@@ -31,12 +31,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 0
     KONAEV_TP_FR: 0
-    KONAEV_TP_RL: 0
-    KONAEV_TP_RR: 33.8
+    KONAEV_TP_RL: 33.8
+    KONAEV_TP_RR: 0
     KONAEV_TT_FL: -50
     KONAEV_TT_FR: -50
-    KONAEV_TT_RL: -50
-    KONAEV_TT_RR: 13
+    KONAEV_TT_RL: 13
+    KONAEV_TT_RR: -50
   response: |-
     7A8101762C00BFFFF00
     7A82100000000020000
@@ -45,12 +45,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 0
     KONAEV_TP_FR: 0
-    KONAEV_TP_RL: 34.4
-    KONAEV_TP_RR: 0
+    KONAEV_TP_RL: 0
+    KONAEV_TP_RR: 34.4
     KONAEV_TT_FL: -50
     KONAEV_TT_FR: -50
-    KONAEV_TT_RL: 14
-    KONAEV_TT_RR: -50
+    KONAEV_TT_RL: -50
+    KONAEV_TT_RR: 14
   response: |-
     7A8101762C00BFFFF00
     7A82100000000020000
@@ -73,8 +73,8 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 0
     KONAEV_TP_FR: 33.6
-    KONAEV_TP_RL: 34.2
-    KONAEV_TP_RR: 33.8
+    KONAEV_TP_RL: 33.8
+    KONAEV_TP_RR: 34.2
     KONAEV_TT_FL: -50
     KONAEV_TT_FR: 13
     KONAEV_TT_RL: 12
@@ -87,12 +87,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 0
     KONAEV_TP_FR: 38.4
-    KONAEV_TP_RL: 38.6
-    KONAEV_TP_RR: 39.4
+    KONAEV_TP_RL: 39.4
+    KONAEV_TP_RR: 38.6
     KONAEV_TT_FL: -50
     KONAEV_TT_FR: 28
-    KONAEV_TT_RL: 27
-    KONAEV_TT_RR: 32
+    KONAEV_TT_RL: 32
+    KONAEV_TT_RR: 27
   response: |-
     7A8101762C00BFFFF00
     7A8210000000002C04E
@@ -101,8 +101,8 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 34.2
     KONAEV_TP_FR: 33.4
-    KONAEV_TP_RL: 33.8
-    KONAEV_TP_RR: 33.4
+    KONAEV_TP_RL: 33.4
+    KONAEV_TP_RR: 33.8
     KONAEV_TT_FL: 13
     KONAEV_TT_FR: 12
     KONAEV_TT_RL: 11
@@ -115,12 +115,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 34.4
     KONAEV_TP_FR: 0
-    KONAEV_TP_RL: 33.8
-    KONAEV_TP_RR: 0
+    KONAEV_TP_RL: 0
+    KONAEV_TP_RR: 33.8
     KONAEV_TT_FL: 13
     KONAEV_TT_FR: -50
-    KONAEV_TT_RL: 12
-    KONAEV_TT_RR: -50
+    KONAEV_TT_RL: -50
+    KONAEV_TT_RR: 12
   response: |-
     7A8101762C00BFFFF00
     7A82100AC3F01000000
@@ -129,12 +129,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 34.6
     KONAEV_TP_FR: 34.6
-    KONAEV_TP_RL: 34.8
-    KONAEV_TP_RR: 34.2
+    KONAEV_TP_RL: 34.2
+    KONAEV_TP_RR: 34.8
     KONAEV_TT_FL: 14
     KONAEV_TT_FR: 16
-    KONAEV_TT_RL: 14
-    KONAEV_TT_RR: 13
+    KONAEV_TT_RL: 13
+    KONAEV_TT_RR: 14
   response: |-
     7A8101762C00BFFFF00
     7A82100AD400200AD42
@@ -143,8 +143,8 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 34.8
     KONAEV_TP_FR: 34
-    KONAEV_TP_RL: 34.2
-    KONAEV_TP_RR: 34
+    KONAEV_TP_RL: 34
+    KONAEV_TP_RR: 34.2
     KONAEV_TT_FL: 15
     KONAEV_TT_FR: 14
     KONAEV_TT_RL: 13
@@ -157,8 +157,8 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 34.8
     KONAEV_TP_FR: 34
-    KONAEV_TP_RL: 34.2
-    KONAEV_TP_RR: 34
+    KONAEV_TP_RL: 34
+    KONAEV_TP_RR: 34.2
     KONAEV_TT_FL: 15
     KONAEV_TT_FR: 14
     KONAEV_TT_RL: 13
@@ -171,12 +171,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 38.2
     KONAEV_TP_FR: 37.2
-    KONAEV_TP_RL: 37.2
-    KONAEV_TP_RR: 36.8
+    KONAEV_TP_RL: 36.8
+    KONAEV_TP_RR: 37.2
     KONAEV_TT_FL: 30
     KONAEV_TT_FR: 29
-    KONAEV_TT_RL: 27
-    KONAEV_TT_RR: 25
+    KONAEV_TT_RL: 25
+    KONAEV_TT_RR: 27
   response: |-
     7A8101762C00BFFFF00
     7A82100BF500100BA4F
@@ -185,12 +185,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 41.6
     KONAEV_TP_FR: 41.8
-    KONAEV_TP_RL: 39.2
-    KONAEV_TP_RR: 38.2
+    KONAEV_TP_RL: 38.2
+    KONAEV_TP_RR: 39.2
     KONAEV_TT_FL: 20
     KONAEV_TT_FR: 18
-    KONAEV_TT_RL: 16
-    KONAEV_TT_RR: 15
+    KONAEV_TT_RL: 15
+    KONAEV_TT_RR: 16
   response: |-
     7A8101762C00BFFFF00
     7A82100D0460100D144
@@ -199,12 +199,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 42
     KONAEV_TP_FR: 41.4
-    KONAEV_TP_RL: 41.4
-    KONAEV_TP_RR: 40.6
+    KONAEV_TP_RL: 40.6
+    KONAEV_TP_RR: 41.4
     KONAEV_TT_FL: 45
     KONAEV_TT_FR: 46
-    KONAEV_TT_RL: 44
-    KONAEV_TT_RR: 41
+    KONAEV_TT_RL: 41
+    KONAEV_TT_RR: 44
   response: |-
     7A8101762C00BFFFF00
     7A82100D25F0100CF60
@@ -213,12 +213,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 42.6
     KONAEV_TP_FR: 42
-    KONAEV_TP_RL: 42.2
-    KONAEV_TP_RR: 41.2
+    KONAEV_TP_RL: 41.2
+    KONAEV_TP_RR: 42.2
     KONAEV_TT_FL: 50
     KONAEV_TT_FR: 50
-    KONAEV_TT_RL: 49
-    KONAEV_TT_RR: 46
+    KONAEV_TT_RL: 46
+    KONAEV_TT_RR: 49
   response: |-
     7A8101762C00BFFFF00
     7A82100D5640100D264
@@ -227,12 +227,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 42.8
     KONAEV_TP_FR: 42
-    KONAEV_TP_RL: 42.2
-    KONAEV_TP_RR: 41.2
+    KONAEV_TP_RL: 41.2
+    KONAEV_TP_RR: 42.2
     KONAEV_TT_FL: 50
     KONAEV_TT_FR: 51
-    KONAEV_TT_RL: 50
-    KONAEV_TT_RR: 46
+    KONAEV_TT_RL: 46
+    KONAEV_TT_RR: 50
   response: |-
     7A8101762C00BFFFF00
     7A82100D6640100D265
@@ -241,12 +241,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 43
     KONAEV_TP_FR: 41.2
-    KONAEV_TP_RL: 42
-    KONAEV_TP_RR: 42.4
+    KONAEV_TP_RL: 42.4
+    KONAEV_TP_RR: 42
     KONAEV_TT_FL: 43
     KONAEV_TT_FR: 43
-    KONAEV_TT_RL: 40
-    KONAEV_TT_RR: 39
+    KONAEV_TT_RL: 39
+    KONAEV_TT_RR: 40
   response: |-
     7A8101762C00BFFFF00
     7A82100D75D0100CE5D
@@ -255,12 +255,12 @@ test_cases:
 - expected_values:
     KONAEV_TP_FL: 43.4
     KONAEV_TP_FR: 42.4
-    KONAEV_TP_RL: 43
-    KONAEV_TP_RR: 42.4
+    KONAEV_TP_RL: 42.4
+    KONAEV_TP_RR: 43
     KONAEV_TT_FL: 48
     KONAEV_TT_FR: 46
-    KONAEV_TT_RL: 45
-    KONAEV_TT_RR: 44
+    KONAEV_TT_RL: 44
+    KONAEV_TT_RR: 45
   response: |-
     7A8101762C00BFFFF00
     7A82100D9620100D460
