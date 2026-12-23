@@ -109,9 +109,58 @@
     {"id": "KONAEV_HL_HIGH",  "path": "Lights",  "fmt": {"bix": 55, "len": 1, "max": 1, "unit": "offon"}, "name": "Headlight high beam"},
     {"id": "KONAEV_HL_LOW",   "path": "Lights",  "fmt": {"bix": 63, "len": 1, "max": 1, "unit": "offon"}, "name": "Headlight low beam"}
   ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B001"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B001_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B001 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B002"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B002_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B002 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B003"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B003_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B003 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B004"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B004_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B004 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B005"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B005_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B005 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B007"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B007_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B007 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B008"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BRAKE_SWITCH_7A0", "path": "Control", "fmt": {"bix": 51, "len": 1, "max": 1, "unit": "offon"}, "name": "Brake switch (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B009"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_PARK_SENSOR_RCL", "path": "Control", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar"}, "name": "Parking sensor rear center left level (unconfirmed)"},
+    {"id": "KONAEV_PARK_SENSOR_RCR", "path": "Control", "fmt": {"bix": 40, "len": 8, "max": 255, "unit": "scalar"}, "name": "Parking sensor rear center right level (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B00A"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B00A_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B00A raw value (unconfirmed)"}
+  ]},
 { "hdr": "7A0", "rax": "7A8", "fcm1": true, "cmd": {"22": "B00C"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "KONAEV_HEATED_WHEEL",  "path": "Climate",  "fmt": {"bix": 34, "len": 1, "max": 1, "unit": "offon"}, "name": "Heated steering wheel"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B00D"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B00D_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B00D raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B00E"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B00E_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B00E raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "dbg": true, "cmd": {"22": "B012"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_BCM_B012_RAW", "path": "Control", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "BCM B012 raw value (unconfirmed)"}
   ]},
 { "hdr": "7A0", "rax": "7A8", "fcm1": true, "cmd": {"22": "C00B"}, "freq": 15, "dbgfilter": { "years": [2019], "from": 2025 },
   "signals": [
@@ -168,6 +217,22 @@
     {"id": "KONAEV_HVAC_COOLANT_T",   "path": "Engine",  "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius"}, "name": "Coolant temperature"},
     {"id": "KONAEV_HVAC_INVERTER_T",  "path": "Engine",  "fmt": {"bix": 96, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius"}, "name": "Inverter temperature"}
   ]},
+{ "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "01A2"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_HVAC_01A2_RAW", "path": "Climate", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "HVAC 01A2 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "01A3"}, "freq": 1,
+  "signals": [
+    {"id": "KONAEV_HVAC_HV_VDC", "path": "Climate", "fmt": {"bix": 208, "len": 16, "max": 6553.5, "div": 10, "unit": "volts"}, "name": "HVAC high voltage supply (unconfirmed)"}
+  ]},
+{ "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "01A4"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_HVAC_01A4_RAW", "path": "Climate", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "HVAC 01A4 raw value (unconfirmed)"}
+  ]},
+{ "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "01A5"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_HVAC_01A5_RAW", "path": "Climate", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "HVAC 01A5 raw value (unconfirmed)"}
+  ]},
 { "hdr": "7C6", "rax": "7CE", "fcm1": true, "cmd": {"22": "B002"}, "freq": 5, "dbgfilter": { "years": [2019], "from": 2025 },
   "signals": [
     {"id": "KONAEV_ODO_KM",  "path": "Trips",  "fmt": {"bix": 48, "len": 24, "max": 16777215, "unit": "kilometers"}, "name": "Odometer, km", "suggestedMetric": "odometer"},
@@ -180,6 +245,10 @@
     {"id": "KONAEV_RL_VSS",  "path": "Movement",  "fmt": {"bix": 104, "len": 8, "max": 127, "min": -127.5, "sign": true, "unit": "kilometersPerHour"}, "name": "Rear left wheel speed"},
     {"id": "KONAEV_RR_VSS",  "path": "Movement",  "fmt": {"bix": 112, "len": 8, "max": 127, "min": -127.5, "sign": true, "unit": "kilometersPerHour"}, "name": "Rear right wheel speed"}
   ]},
+{ "hdr": "7D1", "rax": "7D9", "dbg": true, "cmd": {"22": "0103"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_ABS_0103_RAW", "path": "Movement", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "ABS 0103 raw value (unconfirmed)"}
+  ]},
 { "hdr": "7D1", "rax": "7D9", "cmd": {"22": "0104"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "KONAEV_WHEEL_FL_VSS",  "path": "Movement",  "fmt": {"bix": 80, "len": 8, "max": 255, "unit": "kilometersPerHour"}, "name": "Front left wheel speed"},
@@ -188,6 +257,10 @@
     {"id": "KONAEV_WHEEL_RR_VSS",  "path": "Movement",  "fmt": {"bix": 104, "len": 8, "max": 255, "unit": "kilometersPerHour"}, "name": "Rear right wheel speed"},
     {"id": "KONAEV_VSS_AVG",      "path": "Movement",  "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "kilometersPerHour"}, "name": "ABS speed (avg)"},
     {"id": "KONAEV_TC_SWITCH",    "path": "Movement",  "fmt": {"bix": 150, "len": 1, "max": 1, "unit": "noyes"}, "name": "ABS traction control switch (raw)"}
+  ]},
+{ "hdr": "7D1", "rax": "7D9", "dbg": true, "cmd": {"22": "0201"}, "freq": 2,
+  "signals": [
+    {"id": "KONAEV_ABS_0201_RAW", "path": "Movement", "fmt": {"bix": 0, "len": 16, "max": 65535, "unit": "scalar"}, "name": "ABS 0201 raw value (unconfirmed)"}
   ]},
 { "hdr": "7D1", "rax": "7D9", "dbg": true, "cmd": {"22": "4000"}, "freq": 0.1,
   "signals": [
@@ -249,6 +322,14 @@
     {"id": "KONAEV_DISCONNECTOR_ACTUATOR_MOTOR_CURRENT",  "path": "Engine",  "fmt": {"bix": 96, "len": 8, "max": 254, "min": -256, "mul": 2, "sign": true, "unit": "amps"}, "name": "Disconnector actuator motor current"},
     {"id": "KONAEV_DISCONNECTOR_INVERTER_PWM_DUTY",       "path": "Engine",  "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 100, "mul": 78.125, "div": 10000, "sign": true, "unit": "percent"}, "name": "Disconnector inverter PWM duty"},
     {"id": "KONAEV_DISCONNECTOR_ZERO_COUNT_OFFSET",       "path": "Engine",  "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 32767, "min": -32768, "sign": true, "unit": "scalar"}, "name": "Disconnector zero count offset"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "01"}, "freq": 1,
+  "signals": [
+    {"id": "KONAEV_MCU_HV_VDC", "path": "Engine", "fmt": {"bix": 56, "len": 16, "blsb": true, "max": 655.35, "div": 100, "unit": "volts"}, "name": "Motor controller high voltage supply (unconfirmed)"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
+  "signals": [
+    {"id": "KONAEV_MCU_MOTOR_RPM", "path": "Engine", "fmt": {"bix": 32, "len": 16, "blsb": true, "sign": true, "min": -32768, "max": 32767, "unit": "rpm"}, "name": "Motor speed, motor controller (unconfirmed)"}
   ]},
 { "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "0102"}, "freq": 5,
   "signals": [
